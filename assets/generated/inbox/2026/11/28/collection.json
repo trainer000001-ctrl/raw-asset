@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "collection_id": "generated-chatgpt-2026-11-28",
+  "collection_date": "2026-11-28",
+  "timezone": "Asia/Jakarta",
+  "status": "pending_manual_upload",
+  "description": "Generated image batch prepared for manual one-by-one upload. Add a file entry only after successful upload and verification.",
+  "source": {
+    "platform": "ChatGPT",
+    "asset_type": "generated_image",
+    "reference": null
+  },
+  "inventory": {
+    "expected_unique_files": 139,
+    "uploaded_files": 0,
+    "duplicate_copies_excluded": 103
+  },
+  "files": []
+}
