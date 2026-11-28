@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0.0",
+  "repository": "trainer000001-ctrl/raw-asset",
+  "description": "Repository-wide index of raw asset collections.",
+  "collections": [
+    {
+      "collection_id": "generated-chatgpt-2026-11-28",
+      "collection_date": "2026-11-28",
+      "timezone": "Asia/Jakarta",
+      "manifest": "assets/generated/inbox/2026/11/28/collection.json",
+      "status": "pending_manual_upload",
+      "expected_unique_files": 139,
+      "uploaded_files": 0
+    }
+  ]
+}
