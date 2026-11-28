@@ -1,0 +1,10 @@
+# Temporary local staging
+/.incoming/
+/.staging/
+*.part
+*.tmp
+
+# OS/editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
