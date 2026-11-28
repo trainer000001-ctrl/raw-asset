@@ -1,0 +1,11 @@
+# Treat image and archive formats as binary.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.avif binary
+*.tif binary
+*.tiff binary
+*.psd binary
+*.zip binary
