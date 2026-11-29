@@ -11,6 +11,15 @@
       "status": "pending_manual_upload",
       "expected_unique_files": 139,
       "uploaded_files": 0
+    },
+    {
+      "collection_id": "faith-universe-empire-moonwitness-2026-11-29",
+      "collection_date": "2026-11-29",
+      "timezone": "Asia/Jakarta",
+      "manifest": "docs/IMPORT-INVENTORY-2026-11-29.md",
+      "status": "blocked",
+      "expected_unique_files": 57,
+      "uploaded_files": 0
     }
   ]
 }
