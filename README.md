@@ -53,8 +53,9 @@ Koleksi **28 November 2026** disiapkan untuk 139 PNG unik. File gambar belum diu
 
 Lihat [README koleksi](assets/generated/inbox/2026/11/28/README.md) dan [manifest](assets/generated/inbox/2026/11/28/collection.json).
 
-## Prosedur
+## Prosedur dan status ingest
 
+- [Status inventaris dan backlog upload](docs/INGESTION-STATUS.md)
 - [Struktur aset](docs/ASSET-STRUCTURE.md)
 - [Konvensi penamaan](docs/NAMING-CONVENTION.md)
 - [Upload dan verifikasi manual](docs/UPLOAD-WORKFLOW.md)
